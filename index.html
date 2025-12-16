@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pleasure Abu Dhabi Spa</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO -->
+<meta name="description" content="Luxury Spa & Massage Services in Abu Dhabi. 24/7 Relaxation, Wellness & Professional Spa Experience.">
+<meta name="keywords" content="Abu Dhabi Spa, Massage Abu Dhabi, Luxury Spa, Wellness Center, Full Body Massage">
+<meta name="author" content="Pleasure Abu Dhabi Spa">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+body{
+    margin:0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:#111;
+    color:#fff;
+    line-height:1.6;
+}
+
+header{
+    background:#222;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    position:sticky;
+    top:0;
+    z-index:100;
+    box-shadow:0 4px 12px rgba(0,0,0,0.3);
+}
+
+header h1{
+    color:#d4af37;
+    margin:0;
+    font-size:26px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:16px;
+    transition:color 0.3s;
+}
+
+nav a:hover{
+    color:#d4af37;
+}
+
+.call-btn{
+    background:#d4af37;
+    color:#000;
+    padding:10px 18px;
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:all 0.3s;
+}
+
+.call-btn:hover{
+    background:#e6c158;
+    transform:translateY(-2px);
+    box-shadow:0 4px 8px rgba(212,175,55,0.3);
+}
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=1600&q=80") center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero h2{
+    font-size:50px;
+    color:#d4af37;
+    margin-bottom:15px;
+    text-shadow:2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero p{
+    font-size:22px;
+    color:#f0f0f0;
+}
+
+.section{
+    padding:70px 20px;
+    max-width:1200px;
+    margin:auto;
+    text-align:center;
+}
+
+.section h3{
+    color:#d4af37;
+    font-size:32px;
+    margin-bottom:40px;
+    position:relative;
+    display:inline-block;
+}
+
+.section h3:after{
+    content:'';
+    position:absolute;
+    width:60px;
+    height:3px;
+    background:#d4af37;
+    bottom:-10px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+/* SERVICES */
+.services{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.service-item{
+    background:#222;
+    padding:25px;
+    width:240px;
+    border-radius:10px;
+    border-left:4px solid #d4af37;
+    transition:all 0.3s;
+}
+
+.service-item:hover{
+    transform:translateY(-8px);
+    background:#2a2a2a;
+    box-shadow:0 10px 20px rgba(212,175,55,0.2);
+}
+
+.service-item h4{
+    margin:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+}
+
+.service-item i{
+    color:#d4af37;
+    font-size:20px;
+}
+
+/* TEAM */
+.team{
+    background:#181818;
+    border-radius:10px;
+    margin:30px auto;
+}
+
+.team-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.team-member{
+    width:250px;
+    background:#222;
+    border-radius:15px;
+    overflow:hidden;
+    transition:all 0.3s;
+}
+
+.team-member:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(212,175,55,0.2);
+}
+
+.member-img{
+    height:320px;
+    background-size:cover;
+    background-position:center;
+    border-bottom:3px solid #d4af37;
+}
+
+.member-info{
+    padding:20px;
+}
+
+.member-info h3{
+    margin:0 0 5px 0;
+    font-size:22px;
+}
+
+.member-country{
+    color:#d4af37;
+    font-style:italic;
+    margin-bottom:15px;
+    font-size:16px;
+}
+
+.member-contact a{
+    display:inline-block;
+    margin:5px;
+    padding:8px 16px;
+    border-radius:20px;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:14px;
+    transition:all 0.3s;
+}
+
+.whatsapp-btn{
+    background:#25D366;
+    color:#fff;
+}
+
+.whatsapp-btn:hover{
+    background:#1da851;
+    transform:translateY(-2px);
+}
+
+.call-btn-member{
+    background:#d4af37;
+    color:#000;
+}
+
+.call-btn-member:hover{
+    background:#e6c158;
+    transform:translateY(-2px);
+}
+
+/* CONTACT */
+.contact{
+    background:#181818;
+    border-radius:10px;
+    margin:30px auto;
+}
+
+.contact a{
+    display:inline-block;
+    margin:10px;
+    padding:14px 25px;
+    background:#d4af37;
+    color:#000;
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:all 0.3s;
+}
+
+.contact a:hover{
+    background:#e6c158;
+    transform:translateY(-3px);
+    box-shadow:0 6px 12px rgba(212,175,55,0.3);
+}
+
+.contact p{
+    font-size:18px;
+    margin:15px 0;
+}
+
+.contact .highlight{
+    color:#d4af37;
+    font-weight:bold;
+}
+
+footer{
+    background:#000;
+    padding:25px;
+    text-align:center;
+    color:#aaa;
+    border-top:1px solid #333;
+}
+
+footer p{
+    margin:8px 0;
+}
+
+/* WhatsApp Float */
+.whatsapp-float{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    background:#25D366;
+    color:#fff;
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:36px;
+    text-decoration:none;
+    z-index:999;
+    transition:all 0.3s;
+    box-shadow:0 6px 15px rgba(0,0,0,0.4);
+}
+
+.whatsapp-float:hover{
+    transform:scale(1.1);
+    box-shadow:0 8px 20px rgba(37,211,102,0.5);
+}
+
+.whatsapp-float i{
+    font-size:38px;
+}
+
+/* WhatsApp Pulse Animation */
+@keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,0.7)}
+    70%{box-shadow:0 0 0 15px rgba(37,211,102,0)}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}
+}
+
+.whatsapp-pulse{
+    animation:pulse 2s infinite;
+}
+
+/* Responsive */
+@media (max-width:768px){
+    header{
+        flex-direction:column;
+        gap:15px;
+        padding:15px 20px;
+    }
+    
+    nav{
+        display:flex;
+        gap:10px;
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+    
+    nav a{
+        margin:0 8px;
+        font-size:15px;
+    }
+    
+    .hero h2{
+        font-size:36px;
+    }
+    
+    .hero p{
+        font-size:18px;
+    }
+    
+    .section{
+        padding:50px 15px;
+    }
+    
+    .team-member, .service-item{
+        width:90%;
+        max-width:280px;
+    }
+    
+    .whatsapp-float{
+        bottom:20px;
+        right:20px;
+        width:60px;
+        height:60px;
+    }
+    
+    .whatsapp-float i{
+        font-size:34px;
+    }
+}
+
+@media (max-width:480px){
+    .hero h2{
+        font-size:28px;
+    }
+    
+    .section h3{
+        font-size:26px;
+    }
+    
+    .whatsapp-float{
+        bottom:15px;
+        right:15px;
+        width:55px;
+        height:55px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/971569316738?text=Hi%20I%20want%20to%20book%20a%20spa%20service"
+class="whatsapp-float whatsapp-pulse" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+<header>
+<h1>Pleasure Abu Dhabi Spa</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#team">Our Team</a>
+<a href="#contact">Contact</a>
+</nav>
+<a class="call-btn" href="tel:+971569316738">Call Now</a>
+</header>
+
+<section class="hero">
+<div>
+<h2>Pleasure Abu Dhabi Spa</h2>
+<p>Luxury • Comfort • Relaxation • 24/7</p>
+</div>
+</section>
+
+<section id="services" class="section">
+<h3>Our Signature Services</h3>
+<div class="services">
+<div class="service-item"><h4><i class="fas fa-spa"></i> Relaxation Massage</h4></div>
+<div class="service-item"><h4><i class="fas fa-leaf"></i> Aromatherapy</h4></div>
+<div class="service-item"><h4><i class="fas fa-heart"></i> Full Body Spa</h4></div>
+<div class="service-item"><h4><i class="fas fa-brain"></i> Stress Relief</h4></div>
+<div class="service-item"><h4><i class="fas fa-gem"></i> Luxury Experience</h4></div>
+</div>
+</section>
+
+<section id="team" class="section team">
+<h3>Our Beautiful Team</h3>
+<div class="team-container">
+
+<div class="team-member">
+<div class="member-img" style="background-image:url('https://images.unsplash.com/photo-1494790108755-2616b786d4d7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div>
+<div class="member-info">
+<h3>Ziata</h3>
+<p class="member-country">From Russia</p>
+<a class="whatsapp-btn" href="https://wa.me/971569316738?text=Hi%20I%20want%20to%20book%20Ziata">
+<i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+<a class="call-btn-member" href="tel:+971569316738">
+<i class="fas fa-phone"></i> Call
+</a>
+</div>
+</div>
+
+<div class="team-member">
+<div class="member-img" style="background-image:url('https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div>
+<div class="member-info">
+<h3>Diana</h3>
+<p class="member-country">From Ukraine</p>
+<a class="whatsapp-btn" href="https://wa.me/971569316738?text=Hi%20I%20want%20to%20book%20Diana">
+<i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+<a class="call-btn-member" href="tel:+971569316738">
+<i class="fas fa-phone"></i> Call
+</a>
+</div>
+</div>
+
+<div class="team-member">
+<div class="member-img" style="background-image:url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div>
+<div class="member-info">
+<h3>Alina</h3>
+<p class="member-country">From Russia</p>
+<a class="whatsapp-btn" href="https://wa.me/971569316738?text=Hi%20I%20want%20to%20book%20Alina">
+<i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+<a class="call-btn-member" href="tel:+971569316738">
+<i class="fas fa-phone"></i> Call
+</a>
+</div>
+</div>
+
+<div class="team-member">
+<div class="member-img" style="background-image:url('https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div>
+<div class="member-info">
+<h3>Sofia</h3>
+<p class="member-country">From Egypt</p>
+<a class="whatsapp-btn" href="https://wa.me/971569316738?text=Hi%20I%20want%20to%20book%20Sofia">
+<i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+<a class="call-btn-member" href="tel:+971569316738">
+<i class="fas fa-phone"></i> Call
+</a>
+</div>
+</div>
+
+<div class="team-member">
+<div class="member-img" style="background-image:url('https://images.unsplash.com/photo-1517841905240-472988babdf9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div>
+<div class="member-info">
+<h3>Maya</h3>
+<p class="member-country">From Morocco</p>
+<a class="whatsapp-btn" href="https://wa.me/971569316738?text=Hi%20I%20want%20to%20book%20Maya">
+<i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+<a class="call-btn-member" href="tel:+971569316738">
+<i class="fas fa-phone"></i> Call
+</a>
+</div>
+</div>
+
+<div class="team-member">
+<div class="member-img" style="background-image:url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80')"></div>
+<div class="member-info">
+<h3>Nour</h3>
+<p class="member-country">From Iraq</p>
+<a class="whatsapp-btn" href="https://wa.me/971569316738?text=Hi%20I%20want%20to%20book%20Nour">
+<i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+<a class="call-btn-member" href="tel:+971569316738">
+<i class="fas fa-phone"></i> Call
+</a>
+</div>
+</div>
+
+</div>
+
+<p style="font-size:14px;color:#aaa;margin-top:30px;">
+Images are for illustration purposes only. More beautiful therapists available.
+</p>
+</section>
+
+<section id="contact" class="section contact">
+<h3>Contact Us Anytime</h3>
+<a href="https://wa.me/971569316738?text=Hi%20I%20want%20to%20book%20a%20spa%20service">
+<i class="fab fa-whatsapp"></i> Book on WhatsApp
+</a>
+<a href="tel:+971569316738"><i class="fas fa-phone"></i> Call Now</a>
+<p><span class="highlight">Email:</span> chatapplog@gmail.com</p>
+<p><span class="highlight">Location:</span> Shabia 10, Musafah, Abu Dhabi</p>
+<p><span class="highlight">Open:</span> 24/7 • 7 Days a Week</p>
+</section>
+
+<footer>
+<p>© 2025 Pleasure Abu Dhabi Spa</p>
+<p>+971569316738 | chatapplog@gmail.com</p>
+<p>Shabia 10, Musafah, Abu Dhabi</p>
+</footer>
+
+<script>
+// Smooth scrolling
+document.querySelectorAll('nav a').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        if(targetId === '#') return;
+        const targetElement = document.querySelector(targetId);
+        if(targetElement) {
+            window.scrollTo({
+                top: targetElement.offsetTop - 80,
+                behavior: 'smooth'
+            });
+        }
+    });
+});
+
+// Add hover effects
+document.querySelectorAll('.team-member, .service-item').forEach(item => {
+    item.addEventListener('mouseenter', function() {
+        this.style.transform = 'translateY(-10px)';
+    });
+    item.addEventListener('mouseleave', function() {
+        this.style.transform = 'translateY(0)';
+    });
+});
+
+// WhatsApp button click tracking
+document.querySelector('.whatsapp-float').addEventListener('click', function() {
+    console.log('WhatsApp button clicked - Redirecting to: https://wa.me/971569316738');
+});
+
+// Add icons to contact buttons
+document.querySelectorAll('.whatsapp-btn').forEach(btn => {
+    btn.innerHTML = '<i class="fab fa-whatsapp"></i> ' + btn.textContent;
+});
+
+document.querySelectorAll('.call-btn-member').forEach(btn => {
+    btn.innerHTML = '<i class="fas fa-phone"></i> ' + btn.textContent;
+});
+</script>
+
+</body>
+</html>
